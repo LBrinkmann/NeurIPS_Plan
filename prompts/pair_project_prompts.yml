@@ -1,0 +1,39 @@
+multi_agent_rl_with_llms: |
+  I am evaluating two NeurIPS papers to identify which research team would be a stronger potential collaborator for my project, which uses reinforcement learning (RL) to optimize large language models (LLMs) in multi-agent economic games with communication (e.g., Prisoner’s Dilemma, Battle of the Sexes, Stag Hunt).
+
+  I already have:
+  - A dataset of 500 human–human game interactions.
+  - Human clone models trained on this dataset.
+  - A reinforcement learning framework that trains LLMs to play against these human clones.
+
+  I am seeking collaborators with strong technical expertise in **RL for LLMs**, particularly in **multi-turn or multi-agent environments**.  
+  I am *not* interested in teams focusing solely on LLM simulations without RL.  
+  We can contribute human baselines, narrative framing, and some compute resources.
+
+evolutionary_prompt_optimisation: |
+  I am evaluating two NeurIPS papers to identify which could most effectively inform a project I am currently pursuing.
+
+  In this project, different LLMs use distinct prompts to interact with each other in repeated economic games.  
+  Inspired by cultural evolution, the project applies evolutionary mechanisms to refine the prompts used by the LLMs across generations.
+
+  I am particularly interested in work that employs evolutionary or population-based methods to refine the behavior of LLMs in strategic or interactive settings.
+
+artificial_creativity: |
+  I am evaluating two NeurIPS papers to identify which could best inform a research theme I am developing on artificial creativity.
+
+  This line of research examines models or sampling strategies that promote exploration and generative diversity rather than pure predictive performance.  
+  I am especially interested in work that explicitly modifies the optimization objective of LLMs to enhance creativity, or that systematically compares different token sampling strategies for creative generation.  
+  I am *not* interested in papers focusing solely on prompting or multi-agent setups for fostering creativity.
+
+model_collapse: |
+  I am evaluating two NeurIPS papers to identify which could best inform a research theme I am pursuing on the phenomenon of model collapse.
+
+  This work investigates the limitations of AI systems in sustaining exploration, such as distributional collapse from iterative training, convergence in generative models or agents, and strategies to prevent such degenerative dynamics.  
+  I am particularly interested in theoretical or empirical studies addressing mechanisms that preserve diversity, exploration, or innovation over successive training or deployment cycles.
+
+overall_interest_score: |
+  I am evaluating which paper could most meaningfully contribute to my broader research program.
+
+  My research investigates the deep integration of machines into human society. Drawing on complex systems theory, machine learning, and experimental social science, I study hybrid human–AI systems and their emergent dynamics.  
+  I hold a Ph.D. in Computational Social Science (supervised by Prof. Dr. Iyad Rahwan) and an M.Sc. in Physics from the University of Göttingen.  
+  By integrating insights from game theory, collective intelligence, and cultural evolution, my work seeks to advance human–AI collaboration and promote a productive, co-evolutionary relationship between humans and intelligent machines.

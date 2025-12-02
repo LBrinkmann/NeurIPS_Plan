@@ -1,2 +1,4 @@
 .env
 .venv
+google-service-account.json
+data/

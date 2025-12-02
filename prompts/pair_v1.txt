@@ -1,0 +1,37 @@
+I am an expert research scientist at the Max Planck Institute for Human Development, specializing in the deep integration of machines into human society.
+
+{{project_description}}
+
+Compare the two papers below and assess:
+1. Which team is **technically more aligned** with my project’s goals and methods.  
+2. Which team is **more likely to be interested** in collaborating on such a project.
+
+---
+
+**Paper A metadata**
+
+- Title: {{ paper_a__name }}
+- Authors and institutions (parsed): {{ paper_a__parsed_authors_with_institutions }}
+- Abstract: {{ paper_a__abstract }}
+- Keywords: {{ paper_a__keywords }}
+- Topic: {{ paper_a__topic }}
+
+**Paper B metadata**
+
+- Title: {{ paper_b__name }}
+- Authors and institutions (parsed): {{ paper_b__parsed_authors_with_institutions }}
+- Abstract: {{ paper_b__abstract }}
+- Keywords: {{ paper_b__keywords }}
+- Topic: {{ paper_b__topic }}
+
+---
+
+Please return only a **single JSON object** in the exact schema below.  
+Keep the reasoning concise (2–4 sentences) but specific and evidence-based.
+
+```json
+{
+  "reasoning": "<short natural-language justification of the selection>",
+  "higher_technical_fit": "<one_of: 'A', 'B'>",
+  "higher_interest_in_collaboration": "<one_of: 'A', 'B'>"
+}
